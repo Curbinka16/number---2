@@ -1,0 +1,38 @@
+{
+  "next_number": 7,
+  "books": [
+    {
+      "number": 4,
+      "title": "Гарри Поттер",
+      "author": "Дж.К.Роулинг",
+      "genre": "Фантастика",
+      "year": 2000,
+      "description": "про волшебников",
+      "is_read": true,
+      "is_favorite": false,
+      "added_date": "2026-03-20 20:01:22"
+    },
+    {
+      "number": 5,
+      "title": "Оно",
+      "author": "С. Кинг",
+      "genre": "ужасы",
+      "year": 1995,
+      "description": "про клоуна в канализации",
+      "is_read": false,
+      "is_favorite": false,
+      "added_date": "2026-03-20 20:01:53"
+    },
+    {
+      "number": 6,
+      "title": "Война и мир",
+      "author": "Л.Толстой",
+      "genre": "Драма",
+      "year": 1860,
+      "description": "про войну с наполеоном",
+      "is_read": false,
+      "is_favorite": false,
+      "added_date": "2026-03-20 20:29:50"
+    }
+  ]
+}
